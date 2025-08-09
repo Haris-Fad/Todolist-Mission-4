@@ -1,0 +1,296 @@
+/* Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins';
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(./img/rusa.png);
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.container {
+    width: 400px;
+    height: 620px;
+    padding: 12px 20px;
+    border-radius: 15px;
+    background: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgb(0, 0, 0, .9);
+}
+
+.logo {
+    width: 360px;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.logo img {
+    width: 55px;
+    box-shadow: 0 0 20px rgb(0, 0, 0, .9);
+    border-radius: 12px;
+}
+
+/* format tanggal dan waktu */
+.logo p {
+    display: flex;
+    justify-content: right;
+    font-size: 13px;
+}
+
+/* nama dan profesi */
+.box-profile {
+    display: block;
+    position: absolute;
+    left: 85px;
+}
+
+.box-profile h2 {
+    font-size: 1rem;
+}
+
+.box-profile p {
+    font-size: 12px;
+}
+
+.hr {
+    border: 1px solid #333;
+}
+
+.container h2 {
+    margin-bottom: 5px;
+}
+
+.box-form {
+    width: 360px;
+    height: 420px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+
+.input-task, .input-task2, .input-task3 label {
+    width: 160px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.input-task input {
+    width: 360px;
+    height: 36px;
+    padding: 8px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    margin-top: 4px;
+    margin-bottom: 10px;
+    background: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgb(0, 0, 0, .8);
+}
+
+/* Priority & Date */
+.group-row {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-bottom: 10px;
+}
+
+.input-task2 select {
+    width: 175px;
+    height: 30px;
+    outline: none;
+    border-radius: 6px;
+    border: none;
+    display: flex;
+    padding: 5px;
+    margin-top: 4px;
+    cursor: pointer;
+    background: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgb(0, 0, 0, .8);
+    transition: .5s;
+}
+
+
+/* tampilan di dalam task list */
+.low {
+  border-left: 6px solid green;
+  padding-left: 8px;
+}
+.medium {
+  border-left: 6px solid orange;
+  padding-left: 8px;
+}
+.high {
+  border-left: 6px solid red;
+  padding-left: 8px;
+}
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.input-task3 label {
+    position: relative;
+    top: -2px;
+}
+
+.input-task3 input {
+    width: 175px;
+    height: 30px;
+    outline: none;
+    border-radius: 6px;
+    border: none;
+    display: flex;
+    justify-content: space-around;
+    background: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgb(0, 0, 0, .8);
+}
+
+.box-form button {
+    text-align: center;
+    width: 360px;
+    height: 30px;
+    background: linear-gradient(180deg, #ff9800, #ff5722);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-weight: 400;
+    box-shadow: 0 0 30px rgb(0, 0, 0, .8);
+}
+
+.box-form button:hover {
+    opacity: .95;
+}
+
+/* list berubah warna ketika lewat deadline */
+.deadline-passed {
+  background-color: #ec6b6b;
+}
+
+.box-list,
+.box-done {
+    width: 360px;
+    height: 110px;
+    overflow: auto;
+    padding: 3px;
+    margin: 5px 0;
+    background-color: #fff;
+    background: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgb(0, 0, 0, .8);
+    border-radius: 8px;
+    scroll-behavior: smooth;
+} 
+
+/* Scrollbar container */
+.box-list::-webkit-scrollbar, 
+.box-done::-webkit-scrollbar {
+  width: 8px; /* Lebar scrollbar */
+}
+
+/* Scrollbar track (jalurnya) */
+.box-list::-webkit-scrollbar-track, 
+.box-done::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+/* Scrollbar thumb (pegangan) */
+.box-list::-webkit-scrollbar-thumb,
+.box-done::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+/* Efek hover */
+.box-list::-webkit-scrollbar-thumb:hover,
+.box-done::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #ffa726, #ff7043);
+}
+
+.box-list ul li , 
+.box-done ul li {
+    width: 270px;
+    height: 35px;
+    list-style: none;
+    backdrop-filter: blur(20px);
+    border-radius: 7px;
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: 400;
+    color: black;
+}
+
+/* task-list ini ada di main.js */
+.task-list input[type="checkbox"]{
+   position: relative;
+   bottom: -2.5px;
+   color: #ff5722;
+}
+
+.task-list .checkbox {
+    background: #ff5722;
+}
+
+.btn-task-list button {
+    display:inline-block;
+    position: relative;
+    right: -260px;
+    top: -36px;
+    width: 35px;
+    height: 35px;
+    box-shadow: none;
+    color: #333;
+}
+
+.btn-task-list button:hover {
+    transform: scale(1.1);
+}
+.btn-task-list .edit {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.group-btn {
+    display:flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    
+}
+
+.group-btn button {
+    width: 175px;
+    height: 30px;
+    background: linear-gradient(180deg, #ff9800, #ff5722);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 400;
+    box-shadow: 0 0 30px rgb(0, 0, 0, .8);
+}
+
+.group-btn button:hover {
+    opacity: 0.95;
+}
+

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission-4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="logo">
+            <img src="./img/icon-profile.svg" alt="gambar profile">
+            <div class="box-profile">
+                <h2>Haris Fadilah</h2>
+                <p>Software Engineer</p>
+            </div>
+            <p id="dateTime"></p>
+        </section>
+        <hr class="hr">
+    
+        <form class="box-form">
+            <section class="input-task">
+                <label for="taskInput">Task</label>
+                <input type="text" id="taskInput" placeholder="Add your task">
+            </section>
+            
+            <section class="group-row">
+                <div class="input-task2">
+                    <label for="priority">Priority</label>
+                    <select name="" id="priority">
+                        <option class="low">Low</option>
+                        <option class="med">Medium</option>
+                        <option class="high">High</option>
+                    </select>
+                    
+                </div>
+                <div class="input-task3">
+                    <label for="dateInput">Date</label>
+                    <input type="date" id="dateInput">
+                </div>
+            </section>
+
+            <button id="btnAddTask">Add Task</button>
+            <section>
+                <h4>Task List :</h4>
+                <div class="box-list">
+                    <ul id="taskList"></ul>
+                </div>
+                
+                <h4>Completed :</h4>
+                <div class="box-done">
+                    <ul id="doneTask"></ul>
+                </div>
+            </section>
+        </form>
+            <section class="group-btn">
+                <button id="btnCheckAll">Checked All</button>
+                <button id="btnDelAll">Delete All</button>
+            </section>
+    </main>
+
+
+<script src="main.js"></script>
+</body>
+</html>
